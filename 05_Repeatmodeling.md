@@ -47,7 +47,7 @@ source /grphome/fslg_pws472/.bashrc
 conda activate earlgrey
 
 #run Earl Grey
-earlGrey -g <genome_fasta> -t $SLURM_NTASKS -s <species_name> -r arthropoda -d yes -o earl-out/
+earlGrey -g <genome_fasta> -t $SLURM_NTASKS -s <species_name> -r arthropoda -d yes -c yes -o earl-out/
 ```
 
 Start the job!
