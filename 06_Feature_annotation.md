@@ -49,7 +49,7 @@ Now index the reference genome with hisat2-build, and then map the index to the 
 # Index the reference genome:
 hisat2-build arcto_4_HiC_chrom.softmasked.fasta arcto
 # Map index to .fastq files:
-hisat2 -x arcto -1 SRR2083574_1.fastq -2 SRR2083574_2.fastq -S arcto-alignment.bam
+hisat2 -x arcto -1 SRR2083574_1.fastq -2 SRR2083574_2.fastq -S arcto-alignment.sam
 ```
 
 Convert .sam to .bam
